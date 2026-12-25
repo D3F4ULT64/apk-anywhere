@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local runtime data
+*.img
+*.qcow2
+*.apk.tmp
+.apk-anywhere/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
